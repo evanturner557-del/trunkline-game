@@ -78,7 +78,7 @@
           <div style="font-family:'JetBrains Mono',monospace;font-size:0.72rem;text-transform:uppercase;letter-spacing:0.08em;color:#F5B700;margin-bottom:6px;">For Schools &amp; IT Trainers · Whole-School Licence</div>
           <h3>Trunkline Classroom Pack — £29</h3>
           <p>Turn one browser tab into a ready-to-teach networking lab. Includes a 45-minute lesson plan mapped to GCSE / A-Level / AP CS networking syllabi, printable student worksheets, BGP/IXP glossary cards, and teacher answer keys.</p>
-          <a class="tl-btn tl-btn-gold" href="mailto:evanturner557@gmail.com?subject=Trunkline%20Classroom%20Pack%20(%C2%A329)%20Order&body=Hi%2C%20I%27d%20like%20to%20order%20the%20Trunkline%20Classroom%20Pack%20(%C2%A329).%20Please%20send%20the%20Stripe%20checkout%20link.">Get £29 Classroom Pack →</a>
+          <a class="tl-btn tl-btn-gold" href="mailto:localreply@agentmail.to?subject=Trunkline%20Classroom%20Pack%20(%C2%A329)%20Order&body=Hi%2C%20I%27d%20like%20to%20order%20the%20Trunkline%20Classroom%20Pack%20(%C2%A329).%20Please%20send%20the%20Stripe%20checkout%20link.">Get £29 Classroom Pack →</a>
         </div>
 
         <div class="tl-aff">
