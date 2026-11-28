@@ -31,7 +31,6 @@
           <p class="tl-sub">Lay transoceanic fiber, negotiate IXP peering, bill on the 95th percentile, and survive shark bites, backhoes, and BGP route leaks—playable instantly in your browser on desktop or school Chromebooks.</p>
           <div class="tl-ctas">
             <button class="tl-btn tl-btn-primary" id="tlPlayMain" type="button">Play in Browser (Free) →</button>
-            <a class="tl-btn tl-btn-outline" href="#tl-classroom">Explore £29 Classroom Pack</a>
           </div>
           <div style="margin-top:16px;font-family:'JetBrains Mono',monospace;font-size:0.74rem;color:#8BA7BF;">
             ✓ Zero student accounts &nbsp;·&nbsp; ✓ Zero analytics/telemetry &nbsp;·&nbsp; ✓ Works offline on Chromebooks
@@ -44,7 +43,6 @@
             <div class="tl-metric"><div class="tl-metric-val">99.99%</div><div class="tl-metric-lbl">Target Tier-1 SLA</div></div>
             <div class="tl-metric"><div class="tl-metric-val">0 ms</div><div class="tl-metric-lbl">Signup Friction</div></div>
             <div class="tl-metric"><div class="tl-metric-val">BGP / IXP</div><div class="tl-metric-lbl">Real Routing Mechanics</div></div>
-            <div class="tl-metric"><div class="tl-metric-val">45 min</div><div class="tl-metric-lbl">Classroom Lab Ready</div></div>
           </div>
           <p class="tl-noc-note">Built for homelab engineers, network admins, and GCSE / A-Level / AP Computer Science classrooms. No installs, no paywalls on core gameplay.</p>
         </div>
@@ -99,7 +97,6 @@
   pill.innerHTML = `
     <span style="font-family:'Chakra Petch',sans-serif;font-weight:700;color:#00D4AA;padding-left:4px;">TRUNKLINE</span>
     <button type="button" id="tlShowHome">Overview</button>
-    <button type="button" class="tl-pill-cta" id="tlShowPack">Classroom £29</button>
   `;
 
   document.body.appendChild(overlay);
@@ -124,5 +121,4 @@
 
   overlay.querySelectorAll('#tlPlayTop, #tlPlayMain').forEach((b) => b.addEventListener('click', enterGame));
   pill.querySelector('#tlShowHome').addEventListener('click', () => showOverlay(false));
-  pill.querySelector('#tlShowPack').addEventListener('click', () => showOverlay(true));
 })();
