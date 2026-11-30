@@ -75,18 +75,20 @@
         
 
         <div class="tl-aff">
-          <div style="font-family:'JetBrains Mono',monospace;font-size:0.7rem;text-transform:uppercase;letter-spacing:0.08em;color:#8BA7BF;">Homelab &amp; Cloud Hosting Partners (Affiliate Slots)</div>
-          <a class="tl-aff-link" href="https://www.hetzner.com/cloud" target="_blank" rel="noopener sponsored"><span><strong>Hetzner Cloud</strong> — High-bandwidth EU/US VPS</span><span>↗</span></a>
-          <a class="tl-aff-link" href="https://www.digitalocean.com/" target="_blank" rel="noopener sponsored"><span><strong>DigitalOcean</strong> — Simple droplets for labs</span><span>↗</span></a>
-          <a class="tl-aff-link" href="https://ui.com/" target="_blank" rel="noopener sponsored"><span><strong>Ubiquiti UniFi</strong> — Homelab switches &amp; fiber</span><span>↗</span></a>
+          <div style="font-family:'JetBrains Mono',monospace;font-size:0.7rem;text-transform:uppercase;letter-spacing:0.08em;color:#8BA7BF;">Useful Homelab &amp; Cloud Hosting (independent links, no affiliation)</div>
+          <a class="tl-aff-link" href="https://www.hetzner.com/cloud" target="_blank" rel="noopener"><span><strong>Hetzner Cloud</strong> — High-bandwidth EU/US VPS</span><span>↗</span></a>
+          <a class="tl-aff-link" href="https://www.digitalocean.com/" target="_blank" rel="noopener"><span><strong>DigitalOcean</strong> — Simple droplets for labs</span><span>↗</span></a>
+          <a class="tl-aff-link" href="https://ui.com/" target="_blank" rel="noopener"><span><strong>Ubiquiti UniFi</strong> — Homelab switches &amp; fiber</span><span>↗</span></a>
         </div>
       </div>
 
       <div class="tl-footer">
-        <div><strong>Trunkline</strong> · Independent UK Sole Trader Studio · Free, ad-free browser game.</div>
+        <div><strong>Trunkline</strong> · Operated by a UK sole trader trading as Trunkline · Free, ad-free browser game. Nothing is sold on this site.</div>
         <div>
-          Built on MIT-licensed <a href="./LICENSE" target="_blank">Series of Tubes (Frederic Jung)</a> ·
-          <a href="./privacy.html">Privacy</a>
+          Built on MIT-licensed <a href="./LICENSE" target="_blank" rel="noopener">Series of Tubes (Frederic Jung)</a> ·
+          <a href="./privacy.html">Privacy</a> ·
+          <a href="./terms.html">Terms</a> ·
+          <a href="./terms.html#trader">Contact</a>
         </div>
       </div>
     </div>
